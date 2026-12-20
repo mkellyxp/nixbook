@@ -10,7 +10,6 @@
   # Plymouth boot splash screen - hides boot text for cleaner startup
   boot.plymouth.enable = true;
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
   boot.kernelParams = [
     "quiet"
     "splash"
